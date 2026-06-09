@@ -1,0 +1,6 @@
+{
+  "name": "Indian Diet Plan & Calorie Tracker",
+  "description": "Calculate BMI, track daily calorie intake, monitor blood pressure, get Indian diet recommendations, track water intake, and chat with an AI Nutrition Coach.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
